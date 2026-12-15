@@ -1045,7 +1045,7 @@ a.chip:hover{ border-color:var(--navy-300); color:var(--navy); }
   padding:.55rem 0 .55rem .95rem; font-size:var(--step--2); font-family:var(--font-body);
 }
 .footer-newsletter input::placeholder{ color:rgba(255,255,255,.45); }
-.footer-newsletter input:focus{ outline:none; }
+.footer-newsletter input:focus-visible{ outline:2.5px solid var(--gold); outline-offset:3px; border-radius:var(--r-full); }
 .footer-newsletter button{
   flex:0 0 auto; width:32px; height:32px; margin:3px; border-radius:var(--r-full);
   display:grid; place-items:center; background:var(--gold); color:#fff; transition:background var(--t-fast);
